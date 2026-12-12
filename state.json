@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "西門",
+      "kind": "pet_fazai",
+      "label": "摸咗花仔個頭，花仔合眼融化",
+      "at": 1797068197201
+    },
+    {
+      "visitor": "西門",
       "kind": "catch",
       "label": "捉返走佬嘅金仔返入屋",
       "at": 1797068166129
@@ -320,7 +326,7 @@
     "Lucy|feed": 1797062461809,
     "Michelle|pet_fazai": 1797063003020,
     "Michelle|sleepwake": 1797064947589,
-    "西門|pet_fazai": 1797068138495,
+    "西門|pet_fazai": 1797068197201,
     "西門|feed": 1797068074802,
     "西門|scoop": 1797068094462,
     "西門|play": 1797068111470,
@@ -331,11 +337,11 @@
   "energy": 53,
   "escaped": false,
   "fullness": 65,
-  "happiness": 99,
+  "happiness": 100,
   "health": 89,
-  "interactions": 47,
-  "lastAt": 1797068166129,
-  "lastInteractionAt": 1797068166129,
+  "interactions": 48,
+  "lastAt": 1797068197201,
+  "lastInteractionAt": 1797068197201,
   "sick": false,
   "sleeping": false,
   "toiletNeed": 15,

@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Hi",
+      "kind": "sleep",
+      "label": "哄咗金仔瞓覺",
+      "at": 1797054298710
+    },
+    {
+      "visitor": "Hi",
       "kind": "doctor",
       "label": "帶金仔睇醫生，餵咗藥",
       "at": 1797054242282
@@ -84,7 +90,8 @@
     "Hi|boop": 1797054213409,
     "Hi|play": 1797054225185,
     "Hi|feed": 1797054230984,
-    "Hi|doctor": 1797054242282
+    "Hi|doctor": 1797054242282,
+    "Hi|sleepwake": 1797054298710
   },
   "createdAt": 1797053725241,
   "energy": 44,
@@ -92,11 +99,11 @@
   "fullness": 86,
   "happiness": 100,
   "health": 100,
-  "interactions": 12,
-  "lastAt": 1797054242282,
-  "lastInteractionAt": 1797054242282,
+  "interactions": 13,
+  "lastAt": 1797054298710,
+  "lastInteractionAt": 1797054298710,
   "sick": false,
-  "sleeping": false,
+  "sleeping": true,
   "toiletNeed": 79,
   "version": 1,
   "waste": 0

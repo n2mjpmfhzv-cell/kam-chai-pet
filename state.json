@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Chun",
+      "kind": "sleep",
+      "label": "哄咗金仔瞓覺",
+      "at": 1797058233255
+    },
+    {
+      "visitor": "Chun",
       "kind": "feed_crab",
       "label": "餵咗蟹肉畀金仔",
       "at": 1797058218510
@@ -126,7 +132,8 @@
     "Michelle|talk": 1797054836715,
     "Chun|doctor": 1797058182983,
     "Chun|boop": 1797058202942,
-    "Chun|feed": 1797058218510
+    "Chun|feed": 1797058218510,
+    "Chun|sleepwake": 1797058233255
   },
   "createdAt": 1797053725241,
   "energy": 44,
@@ -134,11 +141,11 @@
   "fullness": 100,
   "happiness": 100,
   "health": 100,
-  "interactions": 18,
-  "lastAt": 1797058218510,
-  "lastInteractionAt": 1797058218510,
+  "interactions": 19,
+  "lastAt": 1797058233255,
+  "lastInteractionAt": 1797058233255,
   "sick": false,
-  "sleeping": false,
+  "sleeping": true,
   "toiletNeed": 46,
   "version": 1,
   "waste": 0

@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Sam",
+      "kind": "pet_fazai",
+      "label": "摸咗花仔個頭，花仔合眼融化",
+      "at": 1797070306608
+    },
+    {
+      "visitor": "Sam",
       "kind": "feed_crab",
       "label": "餵咗蟹肉畀金仔",
       "at": 1797070286642
@@ -381,7 +387,7 @@
     "西門|sleepwake": 1797068211609,
     "西門|catch": 1797068261580,
     "西門|toilet": 1797068258914,
-    "Sam|pet_fazai": 1797070247929
+    "Sam|pet_fazai": 1797070306608
   },
   "createdAt": 1797053725241,
   "energy": 53,
@@ -389,9 +395,9 @@
   "fullness": 94,
   "happiness": 100,
   "health": 91,
-  "interactions": 56,
-  "lastAt": 1797070286642,
-  "lastInteractionAt": 1797070286642,
+  "interactions": 57,
+  "lastAt": 1797070306608,
+  "lastInteractionAt": 1797070306608,
   "sick": false,
   "sleeping": false,
   "toiletNeed": 60,

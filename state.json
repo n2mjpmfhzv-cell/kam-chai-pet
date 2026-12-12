@@ -1,6 +1,12 @@
 {
   "activity": [
     {
+      "visitor": "Michelle",
+      "kind": "sleep",
+      "label": "哄咗金仔瞓覺",
+      "at": 1797075008259
+    },
+    {
       "visitor": "Sam",
       "kind": "pet_fazai",
       "label": "摸咗花仔個頭，花仔合眼融化",
@@ -343,7 +349,7 @@
       "at": 1797053725241
     }
   ],
-  "affection": 100,
+  "affection": 97,
   "cooldowns": {
     "Michelle|play": 1797060510243,
     "Sam|feed": 1797070286642,
@@ -379,7 +385,7 @@
     "Lucy|fazai_pat": 1797062437407,
     "Lucy|feed": 1797062461809,
     "Michelle|pet_fazai": 1797063003020,
-    "Michelle|sleepwake": 1797064947589,
+    "Michelle|sleepwake": 1797075008259,
     "西門|pet_fazai": 1797068197201,
     "西門|feed": 1797068270592,
     "西門|scoop": 1797068245812,
@@ -390,17 +396,17 @@
     "Sam|pet_fazai": 1797070306608
   },
   "createdAt": 1797053725241,
-  "energy": 53,
+  "energy": 40,
   "escaped": false,
-  "fullness": 94,
-  "happiness": 100,
-  "health": 91,
-  "interactions": 57,
-  "lastAt": 1797070306608,
-  "lastInteractionAt": 1797070306608,
+  "fullness": 78,
+  "happiness": 90,
+  "health": 95,
+  "interactions": 58,
+  "lastAt": 1797075008259,
+  "lastInteractionAt": 1797075008259,
   "sick": false,
-  "sleeping": false,
-  "toiletNeed": 60,
+  "sleeping": true,
+  "toiletNeed": 68,
   "version": 1,
   "waste": 0
 }

@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Lucy",
+      "kind": "belly_rub",
+      "label": "摸咗金仔個肚仔",
+      "at": 1797062428168
+    },
+    {
+      "visitor": "Lucy",
       "kind": "boop",
       "label": "篤咗金仔個鼻",
       "at": 1797062420814
@@ -211,7 +217,7 @@
       "at": 1797053725241
     }
   ],
-  "affection": 87,
+  "affection": 89,
   "cooldowns": {
     "Michelle|play": 1797060510243,
     "Sam|feed": 1797054077236,
@@ -242,17 +248,18 @@
     "Michelle|feed": 1797060454016,
     "Michelle|doctor": 1797060528262,
     "Lucy|pet_fazai": 1797062413840,
-    "Lucy|boop": 1797062420814
+    "Lucy|boop": 1797062420814,
+    "Lucy|belly": 1797062428168
   },
   "createdAt": 1797053725241,
   "energy": 28,
   "escaped": false,
   "fullness": 49,
-  "happiness": 54,
+  "happiness": 60,
   "health": 85,
-  "interactions": 35,
-  "lastAt": 1797062420814,
-  "lastInteractionAt": 1797062420814,
+  "interactions": 36,
+  "lastAt": 1797062428168,
+  "lastInteractionAt": 1797062428168,
   "sick": false,
   "sleeping": false,
   "toiletNeed": 37,

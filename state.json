@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "西門",
+      "kind": "feed_pudding",
+      "label": "餵咗布甸畀金仔",
+      "at": 1797068270592
+    },
+    {
+      "visitor": "西門",
       "kind": "catch",
       "label": "捉返走佬嘅金仔返入屋",
       "at": 1797068261580
@@ -357,7 +363,7 @@
     "Michelle|pet_fazai": 1797063003020,
     "Michelle|sleepwake": 1797064947589,
     "西門|pet_fazai": 1797068197201,
-    "西門|feed": 1797068074802,
+    "西門|feed": 1797068270592,
     "西門|scoop": 1797068245812,
     "西門|play": 1797068111470,
     "西門|sleepwake": 1797068211609,
@@ -367,15 +373,15 @@
   "createdAt": 1797053725241,
   "energy": 58,
   "escaped": false,
-  "fullness": 55,
+  "fullness": 73,
   "happiness": 100,
   "health": 89,
-  "interactions": 53,
-  "lastAt": 1797068261580,
-  "lastInteractionAt": 1797068261580,
+  "interactions": 54,
+  "lastAt": 1797068270592,
+  "lastInteractionAt": 1797068270592,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 15,
+  "toiletNeed": 33,
   "version": 1,
   "waste": 0
 }

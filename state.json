@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "西門",
+      "kind": "toilet",
+      "label": "陪金仔去砂盤大小便",
+      "at": 1797068258914
+    },
+    {
+      "visitor": "西門",
       "kind": "scoop",
       "label": "幫金仔剷咗屎，清乾淨砂盤",
       "at": 1797068245812
@@ -350,7 +356,7 @@
     "西門|play": 1797068111470,
     "西門|sleepwake": 1797068211609,
     "西門|catch": 1797068166129,
-    "西門|toilet": 1797068231884
+    "西門|toilet": 1797068258914
   },
   "createdAt": 1797053725241,
   "energy": 63,
@@ -358,9 +364,9 @@
   "fullness": 65,
   "happiness": 100,
   "health": 89,
-  "interactions": 51,
-  "lastAt": 1797068245812,
-  "lastInteractionAt": 1797068245812,
+  "interactions": 52,
+  "lastAt": 1797068258914,
+  "lastInteractionAt": 1797068258914,
   "sick": false,
   "sleeping": false,
   "toiletNeed": 15,

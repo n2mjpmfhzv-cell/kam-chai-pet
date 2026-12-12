@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "西門",
+      "kind": "sleep",
+      "label": "哄咗金仔瞓覺",
+      "at": 1797068211609
+    },
+    {
+      "visitor": "西門",
       "kind": "pet_fazai",
       "label": "摸咗花仔個頭，花仔合眼融化",
       "at": 1797068197201
@@ -330,7 +336,7 @@
     "西門|feed": 1797068074802,
     "西門|scoop": 1797068094462,
     "西門|play": 1797068111470,
-    "西門|sleepwake": 1797068153855,
+    "西門|sleepwake": 1797068211609,
     "西門|catch": 1797068166129
   },
   "createdAt": 1797053725241,
@@ -339,11 +345,11 @@
   "fullness": 65,
   "happiness": 100,
   "health": 89,
-  "interactions": 48,
-  "lastAt": 1797068197201,
-  "lastInteractionAt": 1797068197201,
+  "interactions": 49,
+  "lastAt": 1797068211609,
+  "lastInteractionAt": 1797068211609,
   "sick": false,
-  "sleeping": false,
+  "sleeping": true,
   "toiletNeed": 15,
   "version": 1,
   "waste": 0

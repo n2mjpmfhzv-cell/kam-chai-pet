@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "西門",
+      "kind": "catch",
+      "label": "捉返走佬嘅金仔返入屋",
+      "at": 1797068166129
+    },
+    {
+      "visitor": "西門",
       "kind": "sleep",
       "label": "哄咗金仔瞓覺",
       "at": 1797068153855
@@ -318,19 +324,20 @@
     "西門|feed": 1797068074802,
     "西門|scoop": 1797068094462,
     "西門|play": 1797068111470,
-    "西門|sleepwake": 1797068153855
+    "西門|sleepwake": 1797068153855,
+    "西門|catch": 1797068166129
   },
   "createdAt": 1797053725241,
-  "energy": 48,
+  "energy": 53,
   "escaped": false,
-  "fullness": 75,
-  "happiness": 91,
+  "fullness": 65,
+  "happiness": 99,
   "health": 89,
-  "interactions": 46,
-  "lastAt": 1797068153855,
-  "lastInteractionAt": 1797068153855,
+  "interactions": 47,
+  "lastAt": 1797068166129,
+  "lastInteractionAt": 1797068166129,
   "sick": false,
-  "sleeping": true,
+  "sleeping": false,
   "toiletNeed": 15,
   "version": 1,
   "waste": 0

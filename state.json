@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "西門",
+      "kind": "scoop",
+      "label": "幫金仔剷咗屎，清乾淨砂盤",
+      "at": 1797068094462
+    },
+    {
+      "visitor": "西門",
       "kind": "feed_crab",
       "label": "餵咗蟹肉畀金仔",
       "at": 1797068074802
@@ -253,7 +259,7 @@
       "at": 1797053725241
     }
   ],
-  "affection": 95,
+  "affection": 97,
   "cooldowns": {
     "Michelle|play": 1797060510243,
     "Sam|feed": 1797054077236,
@@ -291,20 +297,21 @@
     "Michelle|pet_fazai": 1797063003020,
     "Michelle|sleepwake": 1797064947589,
     "西門|pet_fazai": 1797068042034,
-    "西門|feed": 1797068074802
+    "西門|feed": 1797068074802,
+    "西門|scoop": 1797068094462
   },
   "createdAt": 1797053725241,
   "energy": 57,
   "escaped": false,
   "fullness": 82,
-  "happiness": 75,
+  "happiness": 77,
   "health": 89,
-  "interactions": 42,
-  "lastAt": 1797068074802,
-  "lastInteractionAt": 1797068074802,
+  "interactions": 43,
+  "lastAt": 1797068094462,
+  "lastInteractionAt": 1797068094462,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 88,
+  "toiletNeed": 15,
   "version": 1,
   "waste": 0
 }

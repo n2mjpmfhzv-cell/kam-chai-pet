@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Hi",
+      "kind": "doctor",
+      "label": "帶金仔睇醫生，餵咗藥",
+      "at": 1797054242282
+    },
+    {
+      "visitor": "Hi",
       "kind": "feed_crab",
       "label": "餵咗蟹肉畀金仔",
       "at": 1797054230984
@@ -67,7 +73,7 @@
       "at": 1797053725241
     }
   ],
-  "affection": 45,
+  "affection": 50,
   "cooldowns": {
     "Michelle|play": 1797054152669,
     "Sam|feed": 1797054077236,
@@ -77,7 +83,8 @@
     "Michelle|catch": 1797054211236,
     "Hi|boop": 1797054213409,
     "Hi|play": 1797054225185,
-    "Hi|feed": 1797054230984
+    "Hi|feed": 1797054230984,
+    "Hi|doctor": 1797054242282
   },
   "createdAt": 1797053725241,
   "energy": 44,
@@ -85,9 +92,9 @@
   "fullness": 86,
   "happiness": 100,
   "health": 100,
-  "interactions": 11,
-  "lastAt": 1797054230984,
-  "lastInteractionAt": 1797054230984,
+  "interactions": 12,
+  "lastAt": 1797054242282,
+  "lastInteractionAt": 1797054242282,
   "sick": false,
   "sleeping": false,
   "toiletNeed": 79,

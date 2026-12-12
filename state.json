@@ -4,6 +4,12 @@
       "visitor": "Chun",
       "kind": "sleep",
       "label": "哄咗金仔瞓覺",
+      "at": 1797058235523
+    },
+    {
+      "visitor": "Chun",
+      "kind": "sleep",
+      "label": "哄咗金仔瞓覺",
       "at": 1797058233255
     },
     {
@@ -133,7 +139,7 @@
     "Chun|doctor": 1797058182983,
     "Chun|boop": 1797058202942,
     "Chun|feed": 1797058218510,
-    "Chun|sleepwake": 1797058233255
+    "Chun|sleepwake": 1797058235523
   },
   "createdAt": 1797053725241,
   "energy": 44,
@@ -141,9 +147,9 @@
   "fullness": 100,
   "happiness": 100,
   "health": 100,
-  "interactions": 19,
-  "lastAt": 1797058233255,
-  "lastInteractionAt": 1797058233255,
+  "interactions": 20,
+  "lastAt": 1797058235523,
+  "lastInteractionAt": 1797058235523,
   "sick": false,
   "sleeping": true,
   "toiletNeed": 46,

@@ -1,28 +1,35 @@
 {
   "activity": [
     {
+      "visitor": "Sam",
+      "kind": "feed_crab",
+      "label": "餵咗蟹肉畀金仔",
+      "at": 1797054077236
+    },
+    {
       "visitor": "Michelle",
       "kind": "play_mouse",
       "label": "同金仔玩咗玩具老鼠",
       "at": 1797053725241
     }
   ],
-  "affection": 22,
+  "affection": 24,
   "cooldowns": {
-    "Michelle|play": 1797053725241
+    "Michelle|play": 1797053725241,
+    "Sam|feed": 1797054077236
   },
   "createdAt": 1797053725241,
-  "energy": 71,
+  "energy": 70,
   "escaped": false,
-  "fullness": 63,
-  "happiness": 85,
+  "fullness": 90,
+  "happiness": 92,
   "health": 100,
-  "interactions": 1,
-  "lastAt": 1797053725241,
-  "lastInteractionAt": 1797053725241,
+  "interactions": 2,
+  "lastAt": 1797054077236,
+  "lastInteractionAt": 1797054077236,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 30,
+  "toiletNeed": 55,
   "version": 1,
   "waste": 0
 }

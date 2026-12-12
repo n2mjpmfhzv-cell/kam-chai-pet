@@ -1,6 +1,12 @@
 {
   "activity": [
     {
+      "visitor": "Sam",
+      "kind": "pet_fazai",
+      "label": "摸咗花仔個頭，花仔合眼融化",
+      "at": 1797070247929
+    },
+    {
       "visitor": "西門",
       "kind": "feed_pudding",
       "label": "餵咗布甸畀金仔",
@@ -368,20 +374,21 @@
     "西門|play": 1797068111470,
     "西門|sleepwake": 1797068211609,
     "西門|catch": 1797068261580,
-    "西門|toilet": 1797068258914
+    "西門|toilet": 1797068258914,
+    "Sam|pet_fazai": 1797070247929
   },
   "createdAt": 1797053725241,
-  "energy": 58,
+  "energy": 53,
   "escaped": false,
-  "fullness": 73,
+  "fullness": 66,
   "happiness": 100,
-  "health": 89,
-  "interactions": 54,
-  "lastAt": 1797068270592,
-  "lastInteractionAt": 1797068270592,
+  "health": 91,
+  "interactions": 55,
+  "lastAt": 1797070247929,
+  "lastInteractionAt": 1797070247929,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 33,
+  "toiletNeed": 36,
   "version": 1,
   "waste": 0
 }

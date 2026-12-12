@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>電子寵物金仔同花仔</title>
+<meta name="description" content="同一隻金仔，同一隻花仔：朋友一齊餵、一齊玩、一齊照顧。">
+<link rel="icon" href="assets/kamzai-pose-idle.webp">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="金仔同花仔">
+<meta name="theme-color" content="#fff7ec">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <!-- 入口：人人（包括主人）都要入名 + 共同密碼 -->
+  <section id="gate" class="gate">
+    <img class="gate-hero" src="assets/kamzai-poster-fazai-together.webp" alt="金仔同直耳花仔坐埋一齊">
+    <h1>金仔同花仔等緊你</h1>
+    <p class="gate-sub">呢度係同一隻金仔、同一隻花仔，邊個嚟玩都會影響佢哋。入你個名同朋友之間嘅共同密碼先入到嚟。</p>
+    <div id="setup-needed" class="setup-needed" hidden>
+      <h2>未設定好住</h2>
+      <p>呢個網站仲未接駁到 GitHub 記憶。主人要跟住 <strong>README.md</strong> 嘅步驟：整 repo 同 pet-state branch、開 <strong>setup.html</strong> 生成 config.js，再上載返嚟。設定好之前，唔會用各人分開嘅假狀態頂替。</p>
+    </div>
+    <form id="gate-form">
+      <label>你個名
+        <input id="visitor-name" type="text" maxlength="24" autocomplete="name" placeholder="例如：Chow" required>
+      </label>
+      <label>共同密碼
+        <input id="visitor-password" type="password" autocomplete="current-password" placeholder="朋友之間約定嘅長密碼" required>
+      </label>
+      <p id="gate-error" class="error" role="alert" hidden></p>
+      <button id="gate-submit" type="submit">入去探金仔同花仔</button>
+    </form>
+    <p class="gate-note">密碼只會喺你部機嘅瀏覽器入面解密，唔會傳去任何地方。唔好將密碼公開貼出嚟，只係私下畀朋友。</p>
+  </section>
+
+  <!-- 主畫面 -->
+  <section id="pet-ui" hidden>
+    <div class="stage-wrap">
+      <video id="stage" playsinline muted loop preload="auto"
+             poster="assets/kamzai-poster-fazai-together.webp"
+             aria-label="金仔同花仔嘅畫面，撳佢哋可以互動"></video>
+      <img id="stage-still" alt="花仔靜靜等金仔返嚟" hidden>
+      <div id="speech" class="speech" aria-live="polite"></div>
+      <div class="stage-pills">
+        <span id="mood-pill" class="pill"></span>
+        <span id="sync-pill" class="pill sync">未同步</span>
+      </div>
+      <div id="caption" class="caption"></div>
+    </div>
+
+    <div id="alerts" class="alerts"></div>
+
+    <div class="stats" id="stats"></div>
+
+    <div class="tray" aria-label="道具，撳或者拖去金仔度">
+      <button class="prop" data-kind="feed_crab" aria-label="餵蟹肉"><img src="assets/kamzai-prop-crab.webp" alt=""><span>蟹肉</span></button>
+      <button class="prop" data-kind="feed_pudding" aria-label="餵布甸"><img src="assets/kamzai-prop-pudding.webp" alt=""><span>布甸</span></button>
+      <button class="prop" data-kind="play_paper" aria-label="玩紙球"><img src="assets/kamzai-prop-paper.webp" alt=""><span>紙球</span></button>
+      <button class="prop" data-kind="play_mouse" aria-label="玩玩具老鼠"><img src="assets/kamzai-prop-mouse.webp" alt=""><span>老鼠</span></button>
+      <button class="prop" data-kind="scoop" aria-label="剷屎"><img src="assets/kamzai-prop-scoop.webp" alt=""><span>剷屎</span></button>
+      <button class="prop" data-kind="doctor" aria-label="睇醫生食藥"><img src="assets/kamzai-prop-medicine.webp" alt=""><span>藥</span></button>
+    </div>
+    <p class="hint">撳道具，或者拖道具去金仔度；撳金仔個頭摸佢，撳花仔摸花仔。俾親佢嘅嘢，佢都會真係食、真係玩。</p>
+
+    <div class="actions" id="actions">
+      <button data-kind="pet">摸金仔頭</button>
+      <button data-kind="boop">篤鼻</button>
+      <button data-kind="belly_rub">摸肚仔</button>
+      <button data-kind="paw">俾手</button>
+      <button data-kind="talk">傾偈</button>
+      <button data-kind="pet_fazai" class="fazai-btn">摸花仔</button>
+      <button data-kind="fazai_pat" class="fazai-btn">金仔輕拍花仔</button>
+      <button data-kind="fazai_lick" class="fazai-btn">金仔舔花仔頭</button>
+      <button data-kind="toilet">陪去砂盤</button>
+      <button data-kind="scoop">剷屎</button>
+      <button data-kind="doctor">睇醫生</button>
+      <button data-kind="catch" id="catch-btn">捉返金仔入屋</button>
+      <button data-kind="sleep" id="sleep-btn">哄瞓覺</button>
+    </div>
+
+    <section class="panel">
+      <h2>邊個嚟探過佢哋</h2>
+      <p id="carers" class="carers"></p>
+      <ul id="activity" class="activity"></ul>
+      <p class="meta" id="meta"></p>
+      <h2 style="margin-top:18px">放上手機主畫面</h2>
+      <p class="meta">iPhone 用 Safari 開呢個網站 → 撳下面「分享」→「加入主畫面」→「加入」。之後主畫面就有金仔同花仔，撳入嚟就玩得，唔使經 Muse 小工具。</p>
+      <button id="refresh-btn" class="ghost">即刻同步最新狀態</button>
+      <button id="logout-btn" class="ghost">換人／登出</button>
+    </section>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="pet-core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

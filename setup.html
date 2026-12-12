@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金仔同花仔 — 設定工具（喺自己部電腦開）</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .setup-wrap { max-width: 640px; margin: 0 auto; padding: 20px 16px 40px; line-height: 1.65; }
+  .setup-wrap form { display: grid; gap: 14px; margin-top: 16px; }
+  .setup-wrap label { display: grid; gap: 6px; font-weight: 600; }
+  .setup-wrap input { font: inherit; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+  .setup-wrap .warn { background: var(--surface); border: 1px solid var(--alert); border-radius: 14px; padding: 12px 16px; }
+  .setup-wrap button { padding: 13px; border: 0; border-radius: 14px; font-weight: 700; background: var(--accent); color: var(--on-accent); }
+  .setup-wrap button.ghost-btn { background: transparent; border: 1px solid var(--border); color: var(--text); }
+  #setup-result { white-space: pre-wrap; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px 16px; }
+</style>
+</head>
+<body>
+<main class="setup-wrap">
+  <h1>設定工具：生成 config.js</h1>
+  <p>呢版要喺<strong>你自己部電腦／手機</strong>開（下載咗成個檔案包之後，撳 setup.html），唔好喺網上隨便開陌生人畀你嘅版本。</p>
+  <div class="warn">
+    <strong>安全要點</strong>
+    <ul>
+      <li>你打嘅 token 同共同密碼<strong>只會留喺呢個瀏覽器分頁</strong>，用嚟加密，唔會傳去任何伺服器（除非你自己撳下面「檢查 token」，嗰陣只會連去 GitHub 官方 API）。</li>
+      <li>Token 要用 GitHub 嘅 <strong>fine-grained token</strong>：只揀呢一個 repo、權限只開 <strong>Contents 讀寫</strong>、要 set 到期日。唔好用全帳戶權限嘅 classic token。</li>
+      <li>共同密碼要係<strong>長句式密碼，至少 16 個字</strong>，唔好用你其他帳戶嘅密碼。加密咗嘅 token 會公開放喺 GitHub，密碼太短會俾人慢慢估到。</li>
+      <li>生成完 config.js 之後，<strong>唔好將 token 或者密碼貼去任何聊天、截圖或者檔案</strong>。朋友只需要網站連結加共同密碼，唔需要 token。</li>
+    </ul>
+  </div>
+
+  <form id="setup-form">
+    <label>GitHub 用戶名（owner）
+      <input id="owner" type="text" autocomplete="off" placeholder="例如：chow" required>
+    </label>
+    <label>Repo 名
+      <input id="repo" type="text" autocomplete="off" placeholder="例如：kam-chai-pet" required>
+    </label>
+    <label>Fine-grained token（只限呢個 repo，Contents 讀寫）
+      <input id="token" type="password" autocomplete="off" placeholder="github_pat_..." required>
+    </label>
+    <label>共同密碼（至少 16 個字，長句最好）
+      <input id="password" type="password" autocomplete="new-password" placeholder="例如：一句只有朋友先知嘅長句子" required>
+    </label>
+    <label>再打一次共同密碼
+      <input id="password2" type="password" autocomplete="new-password" required>
+    </label>
+    <p id="setup-error" class="error" role="alert" hidden></p>
+    <button type="submit">加密並下載 config.js</button>
+    <button type="button" id="check-btn" class="ghost-btn">檢查 token 讀唔讀到 pet-state 嘅 state.json（可選）</button>
+    <button type="button" id="state-btn" class="ghost-btn">下載全新 state.json（第一次設定先需要）</button>
+  </form>
+  <p id="setup-result" hidden></p>
+  <p>下一步跟 README.md：將 config.js 上載去 repo 嘅 main branch，開 GitHub Pages，再私下將連結同共同密碼畀朋友。</p>
+</main>
+<script src="pet-core.js"></script>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+function fail(msg) {
+  const e = $("setup-error");
+  e.textContent = msg;
+  e.hidden = false;
+}
+function download(filename, text) {
+  const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+function readForm() {
+  const owner = $("owner").value.trim();
+  const repo = $("repo").value.trim();
+  const token = $("token").value.trim();
+  const password = $("password").value;
+  const password2 = $("password2").value;
+  if (!owner || !repo) throw new Error("打埋 GitHub 用戶名同 repo 名先啦。");
+  if (!token) throw new Error("貼上你喺 GitHub 整嘅 fine-grained token 先啦。");
+  if (password.length < 16) throw new Error("共同密碼太短啦：至少 16 個字，用一句長句子做密碼。加密檔案會公開，短密碼會俾人估到。");
+  if (password !== password2) throw new Error("兩次打嘅共同密碼唔一樣，再檢查吓。");
+  return { owner, repo, token, password };
+}
+$("setup-form").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  $("setup-error").hidden = true;
+  try {
+    const { owner, repo, token, password } = readForm();
+    const encryptedToken = await PetCore.encryptToken(token, password);
+    const config = { owner, repo, branch: "pet-state", statePath: "state.json", encryptedToken };
+    const text = "/* 電子寵物金仔同花仔 — 設定檔（由 setup.html 生成）\n" +
+      "   入面只有加密咗嘅 token，唔好喺呢度加明文 token 或者密碼。 */\n" +
+      "window.PET_CONFIG = " + JSON.stringify(config, null, 2) + ";\n";
+    download("config.js", text);
+    $("token").value = "";
+    $("password").value = "";
+    $("password2").value = "";
+    const r = $("setup-result");
+    r.hidden = false;
+    r.textContent = "config.js 生成好啦，已經下載。\n" +
+      "1. 將 config.js 上載去 repo 嘅 main branch（取代範本嗰個）。\n" +
+      "2. 確認 pet-state branch 入面有 state.json。\n" +
+      "3. 開 GitHub Pages（main branch），等一兩分鐘。\n" +
+      "4. 私下將網站連結同共同密碼畀朋友，唔好公開貼密碼。\n" +
+      "Token 同密碼已經喺呢版清除咗。";
+  } catch (e) {
+    fail(e.message);
+  }
+});
+$("check-btn").addEventListener("click", async () => {
+  $("setup-error").hidden = true;
+  try {
+    const { owner, repo, token } = readForm();
+    const client = PetCore.createGitHubClient({ owner, repo, token });
+    const { state } = await client.getState();
+    const r = $("setup-result");
+    r.hidden = false;
+    r.textContent = "檢查成功：讀到 pet-state branch 嘅 state.json，金仔而家互動次數係 " +
+      (state.interactions || 0) + "。留意：呢個檢查只證明讀到，寫入權限要 Contents 揀 Read and write 先得。";
+  } catch (e) {
+    fail("檢查失敗：" + e.message + "（檢查吓 repo 名、pet-state branch 有冇 state.json、token 有冇揀啱 repo）");
+  }
+});
+$("state-btn").addEventListener("click", () => {
+  const state = PetCore.initialState(Date.now());
+  download("state.json", JSON.stringify(state, null, 2) + "\n");
+  const r = $("setup-result");
+  r.hidden = false;
+  r.textContent = "全新 state.json 下載好啦。將佢上載去 pet-state branch 嘅根目錄。" +
+    "留意：如果金仔已經有紀錄，唔好用新檔案覆蓋，唔係會無晒之前嘅狀態。";
+});
+</script>
+</body>
+</html>

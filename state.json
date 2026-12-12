@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Meow",
+      "kind": "scoop",
+      "label": "幫金仔剷咗屎，清乾淨砂盤",
+      "at": 1797060103968
+    },
+    {
+      "visitor": "Meow",
       "kind": "play_paper",
       "label": "同金仔玩咗紙球",
       "at": 1797060052791
@@ -163,7 +169,7 @@
       "at": 1797053725241
     }
   ],
-  "affection": 72,
+  "affection": 74,
   "cooldowns": {
     "Michelle|play": 1797054152669,
     "Sam|feed": 1797054077236,
@@ -187,7 +193,8 @@
     "Chun|paw": 1797059538756,
     "Chun|catch": 1797059570507,
     "Meow|feed": 1797060035202,
-    "Meow|play": 1797060052791
+    "Meow|play": 1797060052791,
+    "Meow|scoop": 1797060103968
   },
   "createdAt": 1797053725241,
   "energy": 42,
@@ -195,12 +202,12 @@
   "fullness": 94,
   "happiness": 100,
   "health": 100,
-  "interactions": 27,
-  "lastAt": 1797060052791,
-  "lastInteractionAt": 1797060052791,
+  "interactions": 28,
+  "lastAt": 1797060103968,
+  "lastInteractionAt": 1797060103968,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 73,
+  "toiletNeed": 15,
   "version": 1,
   "waste": 0
 }

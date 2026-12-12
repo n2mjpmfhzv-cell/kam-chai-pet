@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Michelle",
+      "kind": "belly_rub",
+      "label": "摸咗金仔個肚仔",
+      "at": 1797088838740
+    },
+    {
+      "visitor": "Michelle",
       "kind": "boop",
       "label": "篤咗金仔個鼻",
       "at": 1797088832725
@@ -425,17 +431,18 @@
     "西門|toilet": 1797068258914,
     "Sam|pet_fazai": 1797070306608,
     "Michelle|pet": 1797088818892,
-    "Michelle|boop": 1797088832725
+    "Michelle|boop": 1797088832725,
+    "Michelle|belly": 1797088838740
   },
   "createdAt": 1797053725241,
   "energy": 65,
   "escaped": false,
   "fullness": 68,
-  "happiness": 89,
+  "happiness": 95,
   "health": 100,
-  "interactions": 63,
-  "lastAt": 1797088832725,
-  "lastInteractionAt": 1797088832725,
+  "interactions": 64,
+  "lastAt": 1797088838740,
+  "lastInteractionAt": 1797088838740,
   "sick": false,
   "sleeping": false,
   "toiletNeed": 54,

@@ -504,11 +504,11 @@
   "happiness": 22,
   "health": 26,
   "interactions": 74,
-  "lastAt": 1797200348041,
-  "lastInteractionAt": 1797200348041,
+  "lastAt": 1797200362077,
+  "lastInteractionAt": 1797200362077,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 55,
+  "toiletNeed": 75,
   "version": 1,
   "waste": 0
 }

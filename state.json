@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Chun",
+      "kind": "sleep",
+      "label": "哄咗金仔瞓覺",
+      "at": 1797200503591
+    },
+    {
+      "visitor": "Chun",
       "kind": "paw",
       "label": "同金仔握咗手（俾手）",
       "at": 1797200491715
@@ -517,7 +523,7 @@
     "Chun|doctor": 1797200425490,
     "Chun|boop": 1797058202942,
     "Chun|feed": 1797200416395,
-    "Chun|sleepwake": 1797200279960,
+    "Chun|sleepwake": 1797200503591,
     "Chun|play": 1797200437221,
     "Chun|talk": 1797200457205,
     "Chun|paw": 1797200491715,
@@ -558,11 +564,11 @@
   "fullness": 29,
   "happiness": 45,
   "health": 88,
-  "interactions": 83,
-  "lastAt": 1797200491715,
-  "lastInteractionAt": 1797200491715,
+  "interactions": 84,
+  "lastAt": 1797200503591,
+  "lastInteractionAt": 1797200503591,
   "sick": false,
-  "sleeping": false,
+  "sleeping": true,
   "toiletNeed": 33,
   "version": 1,
   "waste": 0

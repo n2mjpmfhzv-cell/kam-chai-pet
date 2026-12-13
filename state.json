@@ -485,11 +485,11 @@
   "happiness": 27,
   "health": 32,
   "interactions": 71,
-  "lastAt": 1797200256191,
-  "lastInteractionAt": 1797200256191,
+  "lastAt": 1797200267254,
+  "lastInteractionAt": 1797200267254,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 15,
+  "toiletNeed": 35,
   "version": 1,
   "waste": 0
 }

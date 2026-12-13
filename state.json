@@ -1,6 +1,12 @@
 {
   "activity": [
     {
+      "visitor": "Chun",
+      "kind": "catch",
+      "label": "捉返走佬嘅金仔返入屋",
+      "at": 1797200173260
+    },
+    {
       "visitor": "Michelle",
       "kind": "belly_rub",
       "label": "摸咗金仔個肚仔",
@@ -385,7 +391,7 @@
       "at": 1797053725241
     }
   ],
-  "affection": 100,
+  "affection": 42,
   "cooldowns": {
     "Michelle|play": 1797060510243,
     "Sam|feed": 1797070286642,
@@ -407,7 +413,7 @@
     "Chun|play": 1797059464822,
     "Chun|talk": 1797059519817,
     "Chun|paw": 1797059538756,
-    "Chun|catch": 1797059570507,
+    "Chun|catch": 1797200173260,
     "Meow|feed": 1797060035202,
     "Meow|play": 1797060052791,
     "Meow|scoop": 1797060103968,
@@ -435,17 +441,17 @@
     "Michelle|belly": 1797088838740
   },
   "createdAt": 1797053725241,
-  "energy": 65,
+  "energy": 0,
   "escaped": false,
-  "fullness": 68,
-  "happiness": 95,
-  "health": 100,
-  "interactions": 64,
-  "lastAt": 1797088838740,
-  "lastInteractionAt": 1797088838740,
+  "fullness": 0,
+  "happiness": 8,
+  "health": 38,
+  "interactions": 65,
+  "lastAt": 1797200173260,
+  "lastInteractionAt": 1797200173260,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 54,
+  "toiletNeed": 100,
   "version": 1,
   "waste": 0
 }

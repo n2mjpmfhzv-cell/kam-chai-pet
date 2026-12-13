@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Chun",
+      "kind": "play_mouse",
+      "label": "同金仔玩咗玩具老鼠",
+      "at": 1797200348041
+    },
+    {
+      "visitor": "Chun",
       "kind": "pet",
       "label": "摸咗金仔個頭",
       "at": 1797200317230
@@ -458,7 +464,7 @@
     "Chun|boop": 1797058202942,
     "Chun|feed": 1797200185160,
     "Chun|sleepwake": 1797200279960,
-    "Chun|play": 1797200242705,
+    "Chun|play": 1797200348041,
     "Chun|talk": 1797059519817,
     "Chun|paw": 1797059538756,
     "Chun|catch": 1797200173260,
@@ -494,14 +500,14 @@
   "createdAt": 1797053725241,
   "energy": 0,
   "escaped": false,
-  "fullness": 24,
-  "happiness": 29,
-  "health": 32,
-  "interactions": 73,
-  "lastAt": 1797200325824,
-  "lastInteractionAt": 1797200325824,
+  "fullness": 20,
+  "happiness": 22,
+  "health": 26,
+  "interactions": 74,
+  "lastAt": 1797200348041,
+  "lastInteractionAt": 1797200348041,
   "sick": false,
-  "sleeping": true,
+  "sleeping": false,
   "toiletNeed": 55,
   "version": 1,
   "waste": 0

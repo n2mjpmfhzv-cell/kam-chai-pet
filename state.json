@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Michelle",
+      "kind": "catch",
+      "label": "捉返走佬嘅金仔返入屋",
+      "at": 1797258371818
+    },
+    {
+      "visitor": "Michelle",
       "kind": "play_paper",
       "label": "同金仔玩咗紙球",
       "at": 1797207408161
@@ -541,14 +547,14 @@
       "at": 1797053725241
     }
   ],
-  "affection": 79,
+  "affection": 55,
   "cooldowns": {
     "Michelle|play": 1797207408161,
     "Sam|feed": 1797070286642,
     "Sam|pet": 1797054079169,
     "Hi|belly": 1797054209107,
     "Hi|catch": 1797054186887,
-    "Michelle|catch": 1797054211236,
+    "Michelle|catch": 1797258371818,
     "Hi|boop": 1797054213409,
     "Hi|play": 1797054225185,
     "Hi|feed": 1797054230984,
@@ -595,17 +601,17 @@
     "Chun|belly": 1797200481571
   },
   "createdAt": 1797053725241,
-  "energy": 37,
+  "energy": 0,
   "escaped": false,
-  "fullness": 49,
-  "happiness": 72,
-  "health": 97,
-  "interactions": 90,
-  "lastAt": 1797207408161,
-  "lastInteractionAt": 1797207408161,
+  "fullness": 0,
+  "happiness": 8,
+  "health": 69,
+  "interactions": 91,
+  "lastAt": 1797258371818,
+  "lastInteractionAt": 1797258371818,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 15,
+  "toiletNeed": 100,
   "version": 1,
   "waste": 0
 }

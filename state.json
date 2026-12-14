@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Michelle",
+      "kind": "scoop",
+      "label": "幫金仔剷咗屎，清乾淨砂盤",
+      "at": 1797258382897
+    },
+    {
+      "visitor": "Michelle",
       "kind": "catch",
       "label": "捉返走佬嘅金仔返入屋",
       "at": 1797258371818
@@ -547,7 +553,7 @@
       "at": 1797053725241
     }
   ],
-  "affection": 55,
+  "affection": 57,
   "cooldowns": {
     "Michelle|play": 1797207408161,
     "Sam|feed": 1797070286642,
@@ -560,7 +566,7 @@
     "Hi|feed": 1797054230984,
     "Hi|doctor": 1797054242282,
     "Hi|sleepwake": 1797054298710,
-    "Michelle|scoop": 1797207396844,
+    "Michelle|scoop": 1797258382897,
     "Michelle|talk": 1797054836715,
     "Chun|doctor": 1797200425490,
     "Chun|boop": 1797058202942,
@@ -604,14 +610,14 @@
   "energy": 0,
   "escaped": false,
   "fullness": 0,
-  "happiness": 8,
+  "happiness": 16,
   "health": 69,
-  "interactions": 91,
-  "lastAt": 1797258371818,
-  "lastInteractionAt": 1797258371818,
+  "interactions": 92,
+  "lastAt": 1797258382897,
+  "lastInteractionAt": 1797258382897,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 100,
+  "toiletNeed": 0,
   "version": 1,
   "waste": 0
 }

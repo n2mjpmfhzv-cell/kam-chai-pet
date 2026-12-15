@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Michelle",
+      "kind": "sleep",
+      "label": "哄咗金仔瞓覺",
+      "at": 1797296791826
+    },
+    {
+      "visitor": "Michelle",
       "kind": "play_paper",
       "label": "同金仔玩咗紙球",
       "at": 1797296764928
@@ -697,7 +703,7 @@
     "Lucy|fazai_pat": 1797062437407,
     "Lucy|feed": 1797062461809,
     "Michelle|pet_fazai": 1797296748867,
-    "Michelle|sleepwake": 1797258702267,
+    "Michelle|sleepwake": 1797296791826,
     "西門|pet_fazai": 1797068197201,
     "西門|feed": 1797068270592,
     "西門|scoop": 1797068245812,
@@ -720,11 +726,11 @@
   "fullness": 20,
   "happiness": 6,
   "health": 30,
-  "interactions": 110,
-  "lastAt": 1797296783980,
-  "lastInteractionAt": 1797296783980,
+  "interactions": 111,
+  "lastAt": 1797296791826,
+  "lastInteractionAt": 1797296791826,
   "sick": false,
-  "sleeping": false,
+  "sleeping": true,
   "toiletNeed": 75,
   "version": 1,
   "waste": 1

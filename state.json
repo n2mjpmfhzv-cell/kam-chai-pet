@@ -861,11 +861,11 @@
   "happiness": 41,
   "health": 67,
   "interactions": 133,
-  "lastAt": 1797346404064,
-  "lastInteractionAt": 1797346404064,
+  "lastAt": 1797346412272,
+  "lastInteractionAt": 1797346412272,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 99,
+  "toiletNeed": 100,
   "version": 1,
   "waste": 0
 }

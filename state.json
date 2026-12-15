@@ -825,11 +825,11 @@
   "happiness": 26,
   "health": 73,
   "interactions": 127,
-  "lastAt": 1797346237239,
-  "lastInteractionAt": 1797346237239,
+  "lastAt": 1797346250820,
+  "lastInteractionAt": 1797346250820,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 0,
+  "toiletNeed": 20,
   "version": 1,
   "waste": 0
 }

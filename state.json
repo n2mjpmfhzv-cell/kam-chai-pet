@@ -855,11 +855,11 @@
   "happiness": 37,
   "health": 67,
   "interactions": 132,
-  "lastAt": 1797346360830,
-  "lastInteractionAt": 1797346360830,
+  "lastAt": 1797346375853,
+  "lastInteractionAt": 1797346375853,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 59,
+  "toiletNeed": 79,
   "version": 1,
   "waste": 0
 }

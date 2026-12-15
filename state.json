@@ -843,11 +843,11 @@
   "happiness": 23,
   "health": 67,
   "interactions": 130,
-  "lastAt": 1797346314203,
-  "lastInteractionAt": 1797346314203,
+  "lastAt": 1797346325805,
+  "lastInteractionAt": 1797346325805,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 15,
+  "toiletNeed": 35,
   "version": 1,
   "waste": 0
 }

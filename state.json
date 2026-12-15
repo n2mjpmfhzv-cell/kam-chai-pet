@@ -721,11 +721,11 @@
   "happiness": 6,
   "health": 30,
   "interactions": 110,
-  "lastAt": 1797296780208,
-  "lastInteractionAt": 1797296780208,
+  "lastAt": 1797296783980,
+  "lastInteractionAt": 1797296783980,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 55,
+  "toiletNeed": 75,
   "version": 1,
   "waste": 1
 }

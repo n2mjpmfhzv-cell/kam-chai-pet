@@ -946,11 +946,11 @@
   "happiness": 63,
   "health": 100,
   "interactions": 147,
-  "lastAt": 1797400220936,
-  "lastInteractionAt": 1797400220936,
+  "lastAt": 1797400234867,
+  "lastInteractionAt": 1797400234867,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 35,
+  "toiletNeed": 55,
   "version": 1,
   "waste": 0
 }

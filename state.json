@@ -885,11 +885,11 @@
   "happiness": 16,
   "health": 37,
   "interactions": 137,
-  "lastAt": 1797399928608,
-  "lastInteractionAt": 1797399928608,
+  "lastAt": 1797399942247,
+  "lastInteractionAt": 1797399942247,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 15,
+  "toiletNeed": 35,
   "version": 1,
   "waste": 1
 }

@@ -952,11 +952,11 @@
   "happiness": 65,
   "health": 100,
   "interactions": 148,
-  "lastAt": 1797400265532,
-  "lastInteractionAt": 1797400265532,
+  "lastAt": 1797400280338,
+  "lastInteractionAt": 1797400280338,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 15,
+  "toiletNeed": 35,
   "version": 1,
   "waste": 0
 }

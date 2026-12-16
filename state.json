@@ -891,11 +891,11 @@
   "happiness": 24,
   "health": 37,
   "interactions": 138,
-  "lastAt": 1797400037128,
-  "lastInteractionAt": 1797400037128,
+  "lastAt": 1797400068770,
+  "lastInteractionAt": 1797400068770,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 95,
+  "toiletNeed": 100,
   "version": 1,
   "waste": 0
 }

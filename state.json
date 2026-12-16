@@ -915,11 +915,11 @@
   "happiness": 35,
   "health": 31,
   "interactions": 142,
-  "lastAt": 1797400129304,
-  "lastInteractionAt": 1797400129304,
+  "lastAt": 1797400142914,
+  "lastInteractionAt": 1797400142914,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 44,
+  "toiletNeed": 64,
   "version": 1,
   "waste": 1
 }

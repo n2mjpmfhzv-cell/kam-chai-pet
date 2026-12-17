@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Chun",
+      "kind": "sleep",
+      "label": "哄咗金仔瞓覺",
+      "at": 1797542639404
+    },
+    {
+      "visitor": "Chun",
       "kind": "fazai_pat",
       "label": "叫金仔輕拍咗花仔個頭",
       "at": 1797542616251
@@ -1057,7 +1063,7 @@
     "Chun|doctor": 1797542367621,
     "Chun|boop": 1797058202942,
     "Chun|feed": 1797542560650,
-    "Chun|sleepwake": 1797403935168,
+    "Chun|sleepwake": 1797542639404,
     "Chun|play": 1797542525994,
     "Chun|talk": 1797542442916,
     "Chun|paw": 1797542537916,
@@ -1103,11 +1109,11 @@
   "fullness": 31,
   "happiness": 100,
   "health": 94,
-  "interactions": 173,
-  "lastAt": 1797542625264,
-  "lastInteractionAt": 1797542625264,
+  "interactions": 174,
+  "lastAt": 1797542639404,
+  "lastInteractionAt": 1797542639404,
   "sick": false,
-  "sleeping": false,
+  "sleeping": true,
   "toiletNeed": 20,
   "version": 1,
   "waste": 0

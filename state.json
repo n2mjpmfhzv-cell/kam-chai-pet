@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Chun",
+      "kind": "pet_fazai",
+      "label": "摸咗花仔個頭，花仔合眼融化",
+      "at": 1797542601402
+    },
+    {
+      "visitor": "Chun",
       "kind": "scoop",
       "label": "幫金仔剷咗屎，清乾淨砂盤",
       "at": 1797542590397
@@ -1021,7 +1027,7 @@
       "at": 1797053725241
     }
   ],
-  "affection": 44,
+  "affection": 46,
   "cooldowns": {
     "Michelle|play": 1797400118026,
     "Sam|feed": 1797070286642,
@@ -1070,7 +1076,7 @@
     "Michelle|boop": 1797400084613,
     "Michelle|belly": 1797400092117,
     "Chun|scoop": 1797542590397,
-    "Chun|pet_fazai": 1797542406844,
+    "Chun|pet_fazai": 1797542601402,
     "Chun|pet": 1797542381331,
     "Chun|belly": 1797542470123,
     "Michelle|fazai_pat": 1797296817967,
@@ -1083,11 +1089,11 @@
   "energy": 0,
   "escaped": false,
   "fullness": 31,
-  "happiness": 92,
+  "happiness": 96,
   "health": 94,
-  "interactions": 170,
-  "lastAt": 1797542590397,
-  "lastInteractionAt": 1797542590397,
+  "interactions": 171,
+  "lastAt": 1797542601402,
+  "lastInteractionAt": 1797542601402,
   "sick": false,
   "sleeping": false,
   "toiletNeed": 0,

@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Chun",
+      "kind": "feed_pudding",
+      "label": "餵咗布甸畀金仔",
+      "at": 1797542560650
+    },
+    {
+      "visitor": "Chun",
       "kind": "paw",
       "label": "同金仔握咗手（俾手）",
       "at": 1797542537916
@@ -1009,7 +1015,7 @@
       "at": 1797053725241
     }
   ],
-  "affection": 41,
+  "affection": 42,
   "cooldowns": {
     "Michelle|play": 1797400118026,
     "Sam|feed": 1797070286642,
@@ -1026,7 +1032,7 @@
     "Michelle|talk": 1797400188579,
     "Chun|doctor": 1797542367621,
     "Chun|boop": 1797058202942,
-    "Chun|feed": 1797542350678,
+    "Chun|feed": 1797542560650,
     "Chun|sleepwake": 1797403935168,
     "Chun|play": 1797542525994,
     "Chun|talk": 1797542442916,
@@ -1070,15 +1076,15 @@
   "createdAt": 1797053725241,
   "energy": 0,
   "escaped": false,
-  "fullness": 13,
-  "happiness": 79,
+  "fullness": 31,
+  "happiness": 84,
   "health": 94,
-  "interactions": 168,
-  "lastAt": 1797542537916,
-  "lastInteractionAt": 1797542537916,
+  "interactions": 169,
+  "lastAt": 1797542560650,
+  "lastInteractionAt": 1797542560650,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 55,
+  "toiletNeed": 73,
   "version": 1,
   "waste": 0
 }

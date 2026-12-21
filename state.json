@@ -2,6 +2,12 @@
   "activity": [
     {
       "visitor": "Michelle",
+      "kind": "feed_pudding",
+      "label": "餵咗布甸畀金仔",
+      "at": 1797841388335
+    },
+    {
+      "visitor": "Michelle",
       "kind": "catch",
       "label": "捉返走佬嘅金仔返入屋",
       "at": 1797841353663
@@ -1051,7 +1057,7 @@
       "at": 1797053725241
     }
   ],
-  "affection": 4,
+  "affection": 5,
   "cooldowns": {
     "Michelle|play": 1797400118026,
     "Sam|feed": 1797070286642,
@@ -1079,7 +1085,7 @@
     "Meow|scoop": 1797060103968,
     "Meow|pet_fazai": 1797060117610,
     "Meow|fazai_lick": 1797060134590,
-    "Michelle|feed": 1797400129304,
+    "Michelle|feed": 1797841388335,
     "Michelle|doctor": 1797400170797,
     "Lucy|pet_fazai": 1797062413840,
     "Lucy|boop": 1797062420814,
@@ -1112,15 +1118,15 @@
   "createdAt": 1797053725241,
   "energy": 0,
   "escaped": false,
-  "fullness": 0,
-  "happiness": 8,
+  "fullness": 18,
+  "happiness": 13,
   "health": 25,
-  "interactions": 175,
-  "lastAt": 1797841353663,
-  "lastInteractionAt": 1797841353663,
+  "interactions": 176,
+  "lastAt": 1797841388335,
+  "lastInteractionAt": 1797841388335,
   "sick": false,
   "sleeping": false,
-  "toiletNeed": 100,
+  "toiletNeed": 18,
   "version": 1,
-  "waste": 0
+  "waste": 1
 }
